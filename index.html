@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer 2.0</title>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="pomodoro-container">
+        <div class="modes">
+            <button class="mode-btn" id="pomodoro">Pomodoro</button>
+            <button class="mode-btn" id="shortBreak">Pausa Curta</button>
+            <button class="mode-btn" id="longBreak">Pausa Longa</button>
+        </div>
+        <div id="timer" role="timer" aria-live="polite">25:00</div>
+        <div class="controls">
+            <button id="start-pause">Iniciar</button>
+            <button id="reset">
+                <img src="https://icongr.am/feather/rotate-cw.svg?size=24&color=currentColor" alt="Resetar">
+            </button>
+        </div>
+        <div class="cycle-container">
+            <p>Ciclos Concluídos: <span id="cycle-count">0</span>/<span id="total-cycles">4</span></p>
+        </div>
+    </div>
+    
+    <audio id="notification-sound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
